@@ -1,0 +1,16 @@
+name: headron
+type: remote
+meta:
+  category: developer-tools
+  tags:
+    - developer-tools
+    - remote
+about:
+  title: Headron
+  description: Verification and continuity layer for AI coding agents. Seven advisory read-only Mind tools to plan changes, explain gates, and verify outcomes before merging.
+  icon: https://headron.tech/favicon.ico
+source:
+  project: https://headron.tech
+remote:
+  transport_type: streamable-http
+  url: https://headron.tech/mcp
