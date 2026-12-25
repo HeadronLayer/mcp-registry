@@ -1,0 +1,17 @@
+name: headron
+type: remote
+meta:
+  category: devops
+  tags:
+    - devops
+    - testing
+    - ci
+    - code-verification
+    - remote
+about:
+  title: Headron
+  description: Checks code changes from developers and AI agents. Selects the checks each changed file needs and records what passed, failed or never ran. Design and docs tools are public; Mind planning tools need a Headron Trust or Pro plan.
+  icon: https://headron.tech/assets/apple-touch-180.png
+remote:
+  transport_type: streamable-http
+  url: https://headron.tech/mcp
